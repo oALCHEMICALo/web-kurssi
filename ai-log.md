@@ -1,0 +1,1 @@
+plan.md:n muotoilu ja rautalankojen ohjeistus, HTML-sivujen (index.html, listing.html, about.html, contact.html) perusrakenteet

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autokorjaamo — Yhteystiedot ja ajanvaraus</title>
+</head>
+<body>
+  <header>
+    <p>Autokorjaamo</p>
+    <nav aria-label="Päävalikko">
+      <ul>
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="listing.html">Hinnasto ja työt</a></li>
+        <li><a href="about.html">Meistä</a></li>
+        <li><a href="contact.html">Yhteystiedot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Yhteystiedot ja huoltoajan tiedustelu</h1>
+    <p>Valitse sopiva ajankohta kalenterista, täytä auton rekisterinumero, vian kuvaus ja yhteystietosi.</p>
+
+    <form action="#" method="post">
+      <p>
+        <label for="reg-number">Rekisterinumero</label><br>
+        <input id="reg-number" name="reg-number" type="text" placeholder="ABC-123">
+      </p>
+
+      <p>
+        <label for="booking-date">Toivottu ajankohta (ajanvarauskalenteri)</label><br>
+        <input id="booking-date" name="booking-date" type="date">
+      </p>
+
+      <p>
+        <label for="fault-description">Auton vian kuvaus tai toivottu työ</label><br>
+        <textarea id="fault-description" name="fault-description" rows="4"></textarea>
+      </p>
+
+      <p>
+        <label for="customer-name">Nimi</label><br>
+        <input id="customer-name" name="customer-name" type="text">
+      </p>
+
+      <p>
+        <label for="customer-phone">Puhelinnumero tai sähköposti</label><br>
+        <input id="customer-phone" name="customer-phone" type="text">
+      </p>
+
+      <p>
+        <button type="submit">Lähetä pyyntö</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Autokorjaamo — Luotettavaa autohuoltoa</p>
+  </footer>
+</body>
+</html>
